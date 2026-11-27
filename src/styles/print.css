@@ -1,0 +1,29 @@
+@media print {
+  .topbar,
+  .skilljar-sidebar,
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  .app-shell,
+  .main-content {
+    background: #ffffff !important;
+    color: #141413 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .card,
+  .card-elevated {
+    box-shadow: none !important;
+    border: 1px solid #d4d1c4 !important;
+    break-inside: avoid;
+  }
+
+  a {
+    color: #141413 !important;
+    text-decoration: underline !important;
+  }
+}
+

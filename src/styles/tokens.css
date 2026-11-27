@@ -1,0 +1,85 @@
+:root {
+  /* Anthropic Official Brand Palette — Light Mode (Ivory) */
+  --bg-canvas: #f0eee6;
+  --bg-surface: #faf9f5;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #e8e6dc;
+  --bg-code: #1e1e1c;
+  --ink-code: #faf9f5;
+
+  --border-subtle: #e8e6dc;
+  --border-strong: #d4d1c4;
+
+  --ink-primary: #141413;
+  --ink-secondary: #3d3d3a;
+  --ink-muted: #5e5d59;
+
+  --brand-clay: #d97757;
+  --brand-clay-hover: #c56242;
+  --brand-clay-soft: rgba(217, 119, 87, 0.12);
+
+  --accent-slate: #6a9bcc;
+  --accent-slate-soft: rgba(106, 155, 204, 0.14);
+
+  --accent-olive: #788c5d;
+  --accent-olive-soft: rgba(120, 140, 93, 0.15);
+
+  --accent-danger: #b84a39;
+  --accent-danger-soft: rgba(184, 74, 57, 0.12);
+
+  --accent-warn: #c4882b;
+  --accent-warn-soft: rgba(196, 136, 43, 0.14);
+
+  /* Typography */
+  --font-serif: 'Newsreader', 'Lora', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(20, 20, 19, 0.05);
+  --shadow-md: 0 6px 20px rgba(20, 20, 19, 0.07);
+
+  /* Skilljar Layout Dimensions */
+  --topbar-height: 60px;
+  --sidebar-width: 300px;
+}
+
+[data-theme='dark'] {
+  /* Anthropic Official Brand Palette — Dark Mode (Carbon) */
+  --bg-canvas: #141413;
+  --bg-surface: #1e1e1c;
+  --bg-elevated: #262623;
+  --bg-subtle: #2e2d2a;
+  --bg-code: #0f0f0e;
+  --ink-code: #f0eee6;
+
+  --border-subtle: #2e2d2a;
+  --border-strong: #42413c;
+
+  --ink-primary: #faf9f5;
+  --ink-secondary: #dedcd2;
+  --ink-muted: #b0aea5;
+
+  --brand-clay: #e08667;
+  --brand-clay-hover: #eb9679;
+  --brand-clay-soft: rgba(224, 134, 103, 0.16);
+
+  --accent-slate: #7eb0e0;
+  --accent-slate-soft: rgba(126, 176, 224, 0.15);
+
+  --accent-olive: #91a873;
+  --accent-olive-soft: rgba(145, 168, 115, 0.16);
+
+  --accent-danger: #e06c5b;
+  --accent-danger-soft: rgba(224, 108, 91, 0.16);
+
+  --accent-warn: #dfb056;
+  --accent-warn-soft: rgba(223, 176, 86, 0.16);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.38);
+}
+
